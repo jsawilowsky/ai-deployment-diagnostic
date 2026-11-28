@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.*
+# Client data never goes in the repo
+data/client_*
+data/*_scored.csv
+data/human_review_sample.csv
+data/scoring_runs.jsonl
+# Python
+__pycache__/
+*.pyc
+.venv/
